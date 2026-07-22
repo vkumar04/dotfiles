@@ -1,0 +1,23 @@
+# Never let secrets or machine-local state slip in
+.ssh/
+*.pem
+*.key
+*_rsa
+*_ed25519
+*.p12
+id_*
+*.gpg
+*.kdbx
+
+# Credentials / tokens
+.netrc
+**/credentials
+**/*token*
+**/*secret*
+.env
+.env.*
+
+# Machine-local / regenerated
+fish_variables
+.dotfiles-backup-*/
+*.log

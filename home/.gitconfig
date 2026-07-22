@@ -1,0 +1,23 @@
+[user]
+	email = vick.kumar19@gmail.com
+	name = Vick Kumar
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[push]
+	autoSetupRemote = true
+[core]
+	editor = zed --wait
+	pager = delta
+[include]
+	path = ~/.config/delta/catppuccin.gitconfig
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	features = catppuccin-mocha
+	navigate = true
+	line-numbers = true
+	side-by-side = false
+[merge]
+	conflictStyle = zdiff3

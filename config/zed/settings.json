@@ -1,0 +1,105 @@
+// Zed settings — Web/TS · Python · Elixir/Erlang
+// Docs: https://zed.dev/docs/configuring-zed
+// Reload: Zed applies changes on save. Command palette: Ctrl+Shift+P
+{
+  // Catppuccin theme + icons are auto-installed on startup via auto_install_extensions below.
+  "auto_install_extensions": {
+    "catppuccin": true,
+    "catppuccin-icons": true
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "theme": {
+    "mode": "dark",
+    "dark": "Catppuccin Mocha",
+    "light": "Catppuccin Latte"
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Catppuccin Mocha",
+    "dark": "Catppuccin Mocha"
+  },
+  "ui_font_size": 15,
+  "buffer_font_size": 15,
+  "buffer_font_family": "Zed Plex Mono",
+
+  // Editor behavior
+  "format_on_save": "on",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "tab_size": 2,
+  "soft_wrap": "editor_width",
+  "relative_line_numbers": true,
+  "cursor_blink": false,
+  "scrollbar": { "show": "never" },
+
+  // Wayland/niri: use the system terminal font, open a login shell
+  "terminal": {
+    "shell": { "program": "zsh" },
+    "font_size": 15,
+    "copy_on_select": true
+  },
+
+  "inlay_hints": { "enabled": true },
+  "git": { "inline_blame": { "enabled": true } },
+
+  // AI: disable by default; turn on per-project if you want it
+  "features": { "edit_prediction_provider": "none" },
+
+  // ── Language servers & formatters ──
+  "languages": {
+    // JS/TS: Biome for lint+format (fast), tsserver for types
+    "JavaScript": {
+      "language_servers": ["biome", "vtsls", "!typescript-language-server"],
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": { "source.fixAll.biome": true }
+    },
+    "TypeScript": {
+      "language_servers": ["biome", "vtsls", "!typescript-language-server"],
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": { "source.fixAll.biome": true }
+    },
+    "TSX": {
+      "language_servers": ["biome", "vtsls", "!typescript-language-server"],
+      "formatter": { "language_server": { "name": "biome" } },
+      "code_actions_on_format": { "source.fixAll.biome": true }
+    },
+    "JSON": {
+      "formatter": { "language_server": { "name": "biome" } }
+    },
+
+    // Python: pyright for types, ruff for lint+format
+    "Python": {
+      "language_servers": ["pyright", "ruff"],
+      "format_on_save": "on",
+      "formatter": [
+        { "code_actions": { "source.organizeImports.ruff": true } },
+        { "language_server": { "name": "ruff" } }
+      ],
+      "tab_size": 4
+    },
+
+    // Elixir: LSP provided by the Zed "Elixir" extension (install when prompted).
+    // mix format runs via the language server on save.
+    "Elixir": {
+      "language_servers": ["elixir-ls", "!lexical", "!next-ls"],
+      "format_on_save": "on",
+      "tab_size": 2
+    },
+    "HEEx": {
+      "language_servers": ["elixir-ls", "!lexical", "!next-ls"],
+      "format_on_save": "on"
+    }
+  },
+
+  "lsp": {
+    "pyright": {
+      "settings": {
+        "python": { "analysis": { "typeCheckingMode": "standard" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# spotify-player configuration
+# Full option list: https://github.com/aome510/spotify-player/blob/master/docs/config.md
+theme = "catppuccin_mocha"
+
+# Album-art cover (renders only in graphics-capable terminals — see note below)
+enable_cover_image_cache = true
+cover_img_length = 9
+cover_img_width = 5
+
+# Nice-to-haves
+playback_format = "{track} • {artists} • {album}"
+notify_streaming_only = false
+
+# Built-in playback device — start at full volume, no loudness normalization
+[device]
+volume = 100
+normalization = false
+bitrate = 320

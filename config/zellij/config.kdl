@@ -1,0 +1,21 @@
+// Zellij config — https://zellij.dev/documentation/
+theme "catppuccin-mocha"
+
+default_shell "zsh"
+default_layout "compact"     // slim single-line status bar
+pane_frames true
+mouse_mode true
+copy_command "wl-copy"       // Wayland clipboard
+copy_on_select true
+scrollback_editor "zed --wait"
+show_startup_tips false
+show_release_notes false
+
+// Keep zellij's own bindings from clashing with common shell/editor keys.
+// The on-screen hint bar always shows what's available in the current mode.
+ui {
+    pane_frames {
+        rounded_corners true
+        hide_session_name false
+    }
+}

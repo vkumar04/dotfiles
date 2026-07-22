@@ -1,0 +1,24 @@
+# Ghostty — Catppuccin Mocha (matches the rest of the rice)
+theme = Catppuccin Mocha
+
+# Font — Meslo Nerd Font (glyphs/powerline for prompts & spotify-player)
+font-family = "MesloLGM Nerd Font Mono"
+font-size = 12
+
+# Window — transparent, no CSD (niri tiles it)
+background-opacity = 0.85
+window-decoration = none
+window-padding-x = 10
+window-padding-y = 10
+window-padding-balance = true
+
+# Cursor
+cursor-style = block
+cursor-style-blink = false
+
+# Behavior
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+scrollback-limit = 10000000
+confirm-close-surface = false
+gtk-single-instance = true
